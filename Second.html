@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    
+    <script>
+        var mark = 80;
+        var result = mark >= 80 ? "A" : "B";
+        document.write(result);
+
+        var mark1 = 87;
+        if(mark1 >= 80){
+            document.write("A");
+        }
+        
+        else if(mark1 >= 60){
+            document.write("C");
+        }
+        
+        else{
+            document.write("B");
+        }
+
+        switch(true){
+            case 100:
+                document.write("Full Marks");
+                break;
+            case (mark1 >= 80 && mark1 < 100):
+                document.write("A+");
+                break;
+            case (mark1 >= 70 && mark1 < 80):
+                document.write("A");
+                break;
+            case (mark1 >= 60 && mark1 < 70):
+                document.write("A-");
+                break;
+            case (mark1 >= 50 && mark1 < 60):
+                document.write("B");
+                break;
+            case (mark1 >= 40 && mark1 < 50):
+                document.write("C");
+                break;
+            case (mark1 >= 33 && mark1 < 40):
+                document.write("D");
+                break;
+            default:
+                document.write("Fail");
+        }
+    </script>
+</body>
+</html>
